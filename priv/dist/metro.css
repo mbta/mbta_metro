@@ -2004,7 +2004,8 @@ progress.mbta-progress {
   min-width: 3.125em;
 }
 .mbta-system-route-icon--small {
-  font-size: var(--font-size-sm);
+  font-size: 0.75rem;
+  height: var(--spacing-4);
   min-width: 2em;
 }
 .mbta-system-icon {
