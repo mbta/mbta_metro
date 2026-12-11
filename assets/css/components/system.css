@@ -28,7 +28,8 @@
 }
 
 .mbta-system-route-icon--small {
-  font-size: var(--font-size-sm);
+  font-size: 0.75rem;
+  height: var(--spacing-md);
   min-width: 2em;
 }
 

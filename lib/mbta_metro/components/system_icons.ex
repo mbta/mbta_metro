@@ -321,7 +321,7 @@ defmodule MbtaMetro.Components.SystemIcons do
     |> Enum.sort()
   end
 
-  defp icon_size("small"), do: "1.25rem"
+  defp icon_size("small"), do: "1rem"
   defp icon_size(_), do: "1.5rem"
 
   defp label("bus"), do: gettext("bus")
