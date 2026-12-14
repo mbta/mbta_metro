@@ -14,8 +14,6 @@ defmodule MbtaMetro.Components.Icon do
   See `icon/1` for more information.
   """
 
-  require Logger
-
   use Phoenix.Component
 
   alias MbtaMetro.Utils

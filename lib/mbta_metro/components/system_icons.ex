@@ -26,7 +26,8 @@ defmodule MbtaMetro.Components.SystemIcons do
     "green-line-d",
     "green-line-e",
     "blue-line",
-    "silver-line"
+    "silver-line",
+    nil
   ]
 
   def supported_lines, do: @supported_lines
