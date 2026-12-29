@@ -11,9 +11,9 @@
 #   - https://pkgs.org/ - resource for finding needed packages
 #   - Ex: docker.io/hexpm/elixir:<%= elixir_vsn %>-erlang-<%= otp_vsn %>-debian-<%= debian %>-<%= debian_vsn %>-slim
 #
-ARG ELIXIR_VERSION=1.18.4
-ARG OTP_VERSION=28.0.2
-ARG DEBIAN_VERSION=bookworm-20251117-slim
+ARG ELIXIR_VERSION=1.20.5
+ARG OTP_VERSION=29.2
+ARG DEBIAN_VERSION=bookworm-20261218-slim
 # ARG DEBIAN_VERSION=<%= debian %>-<%= debian_vsn %>-slim
 
 ARG BUILDER_IMAGE="docker.io/hexpm/elixir:${ELIXIR_VERSION}-erlang-${OTP_VERSION}-debian-${DEBIAN_VERSION}"
