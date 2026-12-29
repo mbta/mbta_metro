@@ -342,6 +342,7 @@ defmodule MbtaMetro.Components.SystemIcons do
   defp label("blue-line"), do: "Blue Line"
   defp label(other), do: other
 
+  defp line_initials(nil), do: nil
   defp line_initials("green-line-" <> _), do: "GL"
   defp line_initials("mattapan-line"), do: "RL"
 
